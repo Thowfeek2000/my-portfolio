@@ -1,0 +1,169 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Background with glow */
+.portfolio-bg {
+  background: radial-gradient(circle at top left, #1a2a6c, #0f2027);
+  min-height: 100vh;
+  color: #e7eaf0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Navbar Glass Effect */
+.premium-nav {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* HERO */
+.hero-name {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+}
+
+.hero-title {
+  background: linear-gradient(90deg, #00dbde, #fc00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+  transition: 0.4s;
+}
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* SECTION */
+.section {
+  padding: 90px 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #00dbde, #fc00ff);
+  display: block;
+  margin-top: 8px;
+}
+
+/* SKILLS */
+.skill-box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+.skill-box:hover {
+  transform: translateY(-6px);
+  border: 1px solid #00dbde;
+  box-shadow: 0 5px 20px rgba(0,255,255,0.2);
+}
+
+/* PROJECT CARD - GLASSMORPHISM */
+.project-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow border animation */
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px;
+  background: linear-gradient(120deg, #00dbde, #fc00ff);
+  -webkit-mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* EXPERIENCE */
+.experience-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding: 20px;
+  border-left: 4px solid #00dbde;
+}
+
+/* LANGUAGE */
+.language-box {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+.language-box:hover {
+  transform: translateY(-5px);
+}
+
+/* AWARDS */
+.award-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  transition: 0.3s;
+}
+.award-card:hover {
+  transform: scale(1.05);
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(90deg, #00dbde, #fc00ff);
+  border: none;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* FOOTER */
+.footer {
+  background: rgba(255,255,255,0.05);
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
